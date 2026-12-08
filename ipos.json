@@ -1,75 +1,9 @@
 {
-  "lastUpdated": "07 Dec 2026, 08:28 PM IST",
-  "totalCount": 47,
+  "lastUpdated": "08 Dec 2026, 09:45 AM IST",
+  "totalCount": 44,
   "ipos": [
     {
-      "id": "live-1-a-j-packaging",
-      "companyName": "A J Packaging",
-      "symbol": "AJP",
-      "category": "SME",
-      "subCategory": "NSE SME",
-      "status": "Closed",
-      "statusNote": "Listed",
-      "openDate": "01 Dec 2026",
-      "closeDate": "03 Dec 2026",
-      "allotmentDate": "TBA",
-      "listingDate": "TBA",
-      "minPrice": 175,
-      "maxPrice": 180,
-      "lotSize": 666,
-      "issueSizeCr": 100.0,
-      "gmp": 9,
-      "gmpTrend": "up",
-      "estListingPrice": 189,
-      "estGainPercent": 5.0,
-      "listingPrice": 189.0,
-      "currentPrice": 190.89,
-      "leadManager": "SEBI Registered Merchant Banker",
-      "registrar": "Link Intime India",
-      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-      "subscription": {
-        "qib": 0.0,
-        "nii": 0.0,
-        "retail": 0.0,
-        "total": 0.0
-      },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
-    },
-    {
-      "id": "live-2-matangi-rubber",
-      "companyName": "Matangi Rubber",
-      "symbol": "MR",
-      "category": "Mainboard",
-      "subCategory": "Mainboard",
-      "status": "Closed",
-      "statusNote": "Listed",
-      "openDate": "01 Dec 2026",
-      "closeDate": "03 Dec 2026",
-      "allotmentDate": "TBA",
-      "listingDate": "TBA",
-      "minPrice": 163,
-      "maxPrice": 172,
-      "lotSize": 87,
-      "issueSizeCr": 100.0,
-      "gmp": 12,
-      "gmpTrend": "up",
-      "estListingPrice": 184,
-      "estGainPercent": 6.98,
-      "listingPrice": 184.0,
-      "currentPrice": 185.84,
-      "leadManager": "SEBI Registered Merchant Banker",
-      "registrar": "Purva Sharegistry",
-      "registrarUrl": "https://www.purvashare.com/investor-service/ipo-query",
-      "subscription": {
-        "qib": 0.0,
-        "nii": 0.0,
-        "retail": 0.0,
-        "total": 0.0
-      },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
-    },
-    {
-      "id": "live-3-swara-baby-products",
+      "id": "live-1-swara-baby-products",
       "companyName": "Swara Baby Products",
       "symbol": "SBP",
       "category": "Mainboard",
@@ -99,10 +33,10 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
-      "id": "live-4-monomark-engineering",
+      "id": "live-2-monomark-engineering",
       "companyName": "Monomark Engineering",
       "symbol": "ME",
       "category": "Mainboard",
@@ -117,12 +51,12 @@
       "maxPrice": 65,
       "lotSize": 230,
       "issueSizeCr": 100.0,
-      "gmp": 16,
+      "gmp": 10,
       "gmpTrend": "up",
-      "estListingPrice": 81,
-      "estGainPercent": 24.62,
-      "listingPrice": 81.0,
-      "currentPrice": 81.81,
+      "estListingPrice": 75,
+      "estGainPercent": 15.38,
+      "listingPrice": 75.0,
+      "currentPrice": 75.75,
       "leadManager": "SEBI Registered Merchant Banker",
       "registrar": "KFin Technologies",
       "registrarUrl": "https://kosmic.kfintech.com/ipostatus/",
@@ -132,16 +66,49 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
-      "id": "live-5-vishwas-refoils-consumer",
+      "id": "live-3-encube-ethicals",
+      "companyName": "Encube Ethicals",
+      "symbol": "EE",
+      "category": "Mainboard",
+      "subCategory": "Mainboard",
+      "status": "Closed",
+      "statusNote": "Allotment Out",
+      "openDate": "03 Dec 2026",
+      "closeDate": "07 Dec 2026",
+      "allotmentDate": "TBA",
+      "listingDate": "TBA",
+      "minPrice": 625,
+      "maxPrice": 657,
+      "lotSize": 22,
+      "issueSizeCr": 100.0,
+      "gmp": 239,
+      "gmpTrend": "up",
+      "estListingPrice": 896,
+      "estGainPercent": 36.38,
+      "listingPrice": 896.0,
+      "currentPrice": 904.96,
+      "leadManager": "SEBI Registered Merchant Banker",
+      "registrar": "Maashitla Securities",
+      "registrarUrl": "https://maashitla.com/allotment-status/public-issues",
+      "subscription": {
+        "qib": 0.0,
+        "nii": 0.0,
+        "retail": 0.0,
+        "total": 0.0
+      },
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
+    },
+    {
+      "id": "live-4-vishwas-refoils-consumer",
       "companyName": "Vishwas Refoils & Consumer",
       "symbol": "VRC",
       "category": "SME",
       "subCategory": "NSE SME",
       "status": "Closed",
-      "statusNote": "Awaiting allotment",
+      "statusNote": "Allotment Out",
       "openDate": "03 Dec 2026",
       "closeDate": "07 Dec 2026",
       "allotmentDate": "TBA",
@@ -165,49 +132,16 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
-      "id": "live-6-encube-ethicals",
-      "companyName": "Encube Ethicals",
-      "symbol": "EE",
-      "category": "Mainboard",
-      "subCategory": "Mainboard",
-      "status": "Closed",
-      "statusNote": "Awaiting allotment",
-      "openDate": "03 Dec 2026",
-      "closeDate": "07 Dec 2026",
-      "allotmentDate": "TBA",
-      "listingDate": "TBA",
-      "minPrice": 625,
-      "maxPrice": 657,
-      "lotSize": 22,
-      "issueSizeCr": 100.0,
-      "gmp": 228,
-      "gmpTrend": "up",
-      "estListingPrice": 885,
-      "estGainPercent": 34.7,
-      "listingPrice": 885.0,
-      "currentPrice": 893.85,
-      "leadManager": "SEBI Registered Merchant Banker",
-      "registrar": "Maashitla Securities",
-      "registrarUrl": "https://maashitla.com/allotment-status/public-issues",
-      "subscription": {
-        "qib": 0.0,
-        "nii": 0.0,
-        "retail": 0.0,
-        "total": 0.0
-      },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
-    },
-    {
-      "id": "live-7-travelstack-tech",
+      "id": "live-5-travelstack-tech",
       "companyName": "Travelstack Tech",
       "symbol": "TT",
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Open",
-      "statusNote": "Closes tomorrow",
+      "statusNote": "Closes today (5 PM)",
       "openDate": "04 Dec 2026",
       "closeDate": "08 Dec 2026",
       "allotmentDate": "TBA",
@@ -216,12 +150,12 @@
       "maxPrice": 175,
       "lotSize": 85,
       "issueSizeCr": 100.0,
-      "gmp": 1,
-      "gmpTrend": "up",
-      "estListingPrice": 176,
-      "estGainPercent": 0.57,
-      "listingPrice": 176.0,
-      "currentPrice": 177.76,
+      "gmp": 0,
+      "gmpTrend": "neutral",
+      "estListingPrice": 175,
+      "estGainPercent": 0.0,
+      "listingPrice": 175.0,
+      "currentPrice": 176.75,
       "leadManager": "SEBI Registered Merchant Banker",
       "registrar": "Skyline Financial",
       "registrarUrl": "https://www.skylinerta.com/ipo.php",
@@ -231,49 +165,16 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
-      "id": "live-8-integris-medtech",
-      "companyName": "Integris Medtech",
-      "symbol": "IM",
-      "category": "Mainboard",
-      "subCategory": "Mainboard",
-      "status": "Open",
-      "statusNote": "Closes tomorrow",
-      "openDate": "04 Dec 2026",
-      "closeDate": "08 Dec 2026",
-      "allotmentDate": "TBA",
-      "listingDate": "TBA",
-      "minPrice": 450,
-      "maxPrice": 473,
-      "lotSize": 31,
-      "issueSizeCr": 100.0,
-      "gmp": 12,
-      "gmpTrend": "up",
-      "estListingPrice": 485,
-      "estGainPercent": 2.54,
-      "listingPrice": 485.0,
-      "currentPrice": 489.85,
-      "leadManager": "SEBI Registered Merchant Banker",
-      "registrar": "KFin Technologies",
-      "registrarUrl": "https://kosmic.kfintech.com/ipostatus/",
-      "subscription": {
-        "qib": 0.0,
-        "nii": 0.0,
-        "retail": 0.0,
-        "total": 0.0
-      },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
-    },
-    {
-      "id": "live-9-tmc-transformers",
+      "id": "live-6-tmc-transformers",
       "companyName": "Tmc Transformers",
       "symbol": "TT",
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Open",
-      "statusNote": "Closes tomorrow",
+      "statusNote": "Closes today (5 PM)",
       "openDate": "04 Dec 2026",
       "closeDate": "08 Dec 2026",
       "allotmentDate": "TBA",
@@ -282,12 +183,12 @@
       "maxPrice": 642,
       "lotSize": 23,
       "issueSizeCr": 100.0,
-      "gmp": 31,
+      "gmp": 14,
       "gmpTrend": "up",
-      "estListingPrice": 673,
-      "estGainPercent": 4.83,
-      "listingPrice": 673.0,
-      "currentPrice": 679.73,
+      "estListingPrice": 656,
+      "estGainPercent": 2.18,
+      "listingPrice": 656.0,
+      "currentPrice": 662.56,
       "leadManager": "SEBI Registered Merchant Banker",
       "registrar": "Bigshare Services",
       "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
@@ -297,16 +198,16 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
-      "id": "live-10-shree-balajee-tapes-packaging",
+      "id": "live-7-shree-balajee-tapes-packaging",
       "companyName": "Shree Balajee Tapes & Packaging",
       "symbol": "SBTP",
       "category": "SME",
       "subCategory": "NSE SME",
       "status": "Open",
-      "statusNote": "Closes tomorrow",
+      "statusNote": "Closes today (5 PM)",
       "openDate": "04 Dec 2026",
       "closeDate": "08 Dec 2026",
       "allotmentDate": "TBA",
@@ -330,7 +231,106 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
+    },
+    {
+      "id": "live-8-integris-medtech",
+      "companyName": "Integris Medtech",
+      "symbol": "IM",
+      "category": "Mainboard",
+      "subCategory": "Mainboard",
+      "status": "Open",
+      "statusNote": "Closes today (5 PM)",
+      "openDate": "04 Dec 2026",
+      "closeDate": "08 Dec 2026",
+      "allotmentDate": "TBA",
+      "listingDate": "TBA",
+      "minPrice": 450,
+      "maxPrice": 473,
+      "lotSize": 31,
+      "issueSizeCr": 100.0,
+      "gmp": 7,
+      "gmpTrend": "up",
+      "estListingPrice": 480,
+      "estGainPercent": 1.48,
+      "listingPrice": 480.0,
+      "currentPrice": 484.8,
+      "leadManager": "SEBI Registered Merchant Banker",
+      "registrar": "KFin Technologies",
+      "registrarUrl": "https://kosmic.kfintech.com/ipostatus/",
+      "subscription": {
+        "qib": 0.0,
+        "nii": 0.0,
+        "retail": 0.0,
+        "total": 0.0
+      },
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
+    },
+    {
+      "id": "live-9-gujarat-victory-forgings",
+      "companyName": "Gujarat Victory Forgings",
+      "symbol": "GVF",
+      "category": "Mainboard",
+      "subCategory": "Mainboard",
+      "status": "Open",
+      "statusNote": "Closes tomorrow",
+      "openDate": "07 Dec 2026",
+      "closeDate": "09 Dec 2026",
+      "allotmentDate": "TBA",
+      "listingDate": "TBA",
+      "minPrice": 142,
+      "maxPrice": 152,
+      "lotSize": 98,
+      "issueSizeCr": 100.0,
+      "gmp": 8,
+      "gmpTrend": "up",
+      "estListingPrice": 160,
+      "estGainPercent": 5.26,
+      "listingPrice": 160.0,
+      "currentPrice": 161.6,
+      "leadManager": "SEBI Registered Merchant Banker",
+      "registrar": "KFin Technologies",
+      "registrarUrl": "https://kosmic.kfintech.com/ipostatus/",
+      "subscription": {
+        "qib": 0.0,
+        "nii": 0.0,
+        "retail": 0.0,
+        "total": 0.0
+      },
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
+    },
+    {
+      "id": "live-10-cloud-interiors",
+      "companyName": "Cloud Interiors",
+      "symbol": "CI",
+      "category": "SME",
+      "subCategory": "NSE SME",
+      "status": "Open",
+      "statusNote": "Closes tomorrow",
+      "openDate": "07 Dec 2026",
+      "closeDate": "09 Dec 2026",
+      "allotmentDate": "TBA",
+      "listingDate": "TBA",
+      "minPrice": 64,
+      "maxPrice": 66,
+      "lotSize": 1818,
+      "issueSizeCr": 100.0,
+      "gmp": 0,
+      "gmpTrend": "neutral",
+      "estListingPrice": 66,
+      "estGainPercent": 0.0,
+      "listingPrice": 66.0,
+      "currentPrice": 66.66,
+      "leadManager": "SEBI Registered Merchant Banker",
+      "registrar": "Link Intime India",
+      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+      "subscription": {
+        "qib": 0.0,
+        "nii": 0.0,
+        "retail": 0.0,
+        "total": 0.0
+      },
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "live-11-airpro-technology",
@@ -363,7 +363,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "live-12-antala-industries",
@@ -396,7 +396,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "live-13-maxwell-engineering-solutions",
@@ -429,7 +429,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "live-14-hgs-india",
@@ -462,82 +462,16 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
-      "id": "live-15-mehta-hitech",
-      "companyName": "Mehta Hitech",
-      "symbol": "MH",
-      "category": "Mainboard",
-      "subCategory": "Mainboard",
-      "status": "Upcoming",
-      "statusNote": "Opens tomorrow",
-      "openDate": "08 Dec 2026",
-      "closeDate": "10 Dec 2026",
-      "allotmentDate": "TBA",
-      "listingDate": "TBA",
-      "minPrice": 2026,
-      "maxPrice": 10,
-      "lotSize": 1500,
-      "issueSizeCr": 100.0,
-      "gmp": 0,
-      "gmpTrend": "neutral",
-      "estListingPrice": 10,
-      "estGainPercent": 0.0,
-      "listingPrice": 10.0,
-      "currentPrice": 10.1,
-      "leadManager": "SEBI Registered Merchant Banker",
-      "registrar": "Bigshare Services",
-      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
-      "subscription": {
-        "qib": 0.0,
-        "nii": 0.0,
-        "retail": 0.0,
-        "total": 0.0
-      },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
-    },
-    {
-      "id": "live-16-milestone-gears",
-      "companyName": "Milestone Gears",
-      "symbol": "MG",
-      "category": "Mainboard",
-      "subCategory": "Mainboard",
-      "status": "Upcoming",
-      "statusNote": "Opens tomorrow",
-      "openDate": "08 Dec 2026",
-      "closeDate": "10 Dec 2026",
-      "allotmentDate": "TBA",
-      "listingDate": "TBA",
-      "minPrice": 2026,
-      "maxPrice": 10,
-      "lotSize": 1500,
-      "issueSizeCr": 100.0,
-      "gmp": 0,
-      "gmpTrend": "neutral",
-      "estListingPrice": 10,
-      "estGainPercent": 0.0,
-      "listingPrice": 10.0,
-      "currentPrice": 10.1,
-      "leadManager": "SEBI Registered Merchant Banker",
-      "registrar": "Skyline Financial",
-      "registrarUrl": "https://www.skylinerta.com/ipo.php",
-      "subscription": {
-        "qib": 0.0,
-        "nii": 0.0,
-        "retail": 0.0,
-        "total": 0.0
-      },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
-    },
-    {
-      "id": "live-17-incred-holdings",
+      "id": "live-15-incred-holdings",
       "companyName": "InCred Holdings",
       "symbol": "IH",
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 2 days",
+      "statusNote": "Opens tomorrow",
       "openDate": "09 Dec 2026",
       "closeDate": "11 Dec 2026",
       "allotmentDate": "TBA",
@@ -561,16 +495,16 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
-      "id": "live-18-veritas-finance",
+      "id": "live-16-veritas-finance",
       "companyName": "Veritas Finance",
       "symbol": "VF",
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 2 days",
+      "statusNote": "Opens tomorrow",
       "openDate": "09 Dec 2026",
       "closeDate": "11 Dec 2026",
       "allotmentDate": "TBA",
@@ -594,16 +528,16 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
-      "id": "live-19-lalbaba-engineering",
+      "id": "live-17-lalbaba-engineering",
       "companyName": "Lalbaba Engineering",
       "symbol": "LE",
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 3 days",
+      "statusNote": "Opens in 2 days",
       "openDate": "10 Dec 2026",
       "closeDate": "14 Dec 2026",
       "allotmentDate": "TBA",
@@ -627,16 +561,16 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
-      "id": "live-20-social-worth-technologies",
+      "id": "live-18-social-worth-technologies",
       "companyName": "Social Worth Technologies",
       "symbol": "SWT",
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 3 days",
+      "statusNote": "Opens in 2 days",
       "openDate": "10 Dec 2026",
       "closeDate": "14 Dec 2026",
       "allotmentDate": "TBA",
@@ -660,49 +594,16 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
-      "id": "live-21-oravel-stays-oyo",
-      "companyName": "Oravel Stays (Oyo)",
-      "symbol": "OS",
-      "category": "Mainboard",
-      "subCategory": "Mainboard",
-      "status": "Upcoming",
-      "statusNote": "Opens in 4 days",
-      "openDate": "11 Dec 2026",
-      "closeDate": "15 Dec 2026",
-      "allotmentDate": "TBA",
-      "listingDate": "TBA",
-      "minPrice": 2026,
-      "maxPrice": 15,
-      "lotSize": 1000,
-      "issueSizeCr": 100.0,
-      "gmp": 0,
-      "gmpTrend": "neutral",
-      "estListingPrice": 15,
-      "estGainPercent": 0.0,
-      "listingPrice": 15.0,
-      "currentPrice": 15.15,
-      "leadManager": "SEBI Registered Merchant Banker",
-      "registrar": "Purva Sharegistry",
-      "registrarUrl": "https://www.purvashare.com/investor-service/ipo-query",
-      "subscription": {
-        "qib": 0.0,
-        "nii": 0.0,
-        "retail": 0.0,
-        "total": 0.0
-      },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
-    },
-    {
-      "id": "live-22-atomberg-technologies",
+      "id": "live-19-atomberg-technologies",
       "companyName": "Atomberg Technologies",
       "symbol": "AT",
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 4 days",
+      "statusNote": "Opens in 3 days",
       "openDate": "11 Dec 2026",
       "closeDate": "15 Dec 2026",
       "allotmentDate": "TBA",
@@ -726,82 +627,49 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
-      "id": "live-23-mother-agri-food",
-      "companyName": "Mother Agri Food",
-      "symbol": "MAF",
+      "id": "live-20-oravel-stays-oyo",
+      "companyName": "Oravel Stays (Oyo)",
+      "symbol": "OS",
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens tomorrow",
-      "openDate": "08 Dec 2026",
-      "closeDate": "10 Dec 2026",
+      "statusNote": "Opens in 3 days",
+      "openDate": "11 Dec 2026",
+      "closeDate": "15 Dec 2026",
       "allotmentDate": "TBA",
       "listingDate": "TBA",
       "minPrice": 2026,
-      "maxPrice": 10,
-      "lotSize": 1500,
+      "maxPrice": 15,
+      "lotSize": 1000,
       "issueSizeCr": 100.0,
       "gmp": 0,
       "gmpTrend": "neutral",
-      "estListingPrice": 10,
+      "estListingPrice": 15,
       "estGainPercent": 0.0,
-      "listingPrice": 10.0,
-      "currentPrice": 10.1,
+      "listingPrice": 15.0,
+      "currentPrice": 15.15,
       "leadManager": "SEBI Registered Merchant Banker",
-      "registrar": "Bigshare Services",
-      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
+      "registrar": "Purva Sharegistry",
+      "registrarUrl": "https://www.purvashare.com/investor-service/ipo-query",
       "subscription": {
         "qib": 0.0,
         "nii": 0.0,
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
-      "id": "live-24-aditya-creative-ornaments",
-      "companyName": "Aditya Creative Ornaments",
-      "symbol": "ACO",
-      "category": "Mainboard",
-      "subCategory": "Mainboard",
-      "status": "Upcoming",
-      "statusNote": "Opens in 2 days",
-      "openDate": "09 Dec 2026",
-      "closeDate": "11 Dec 2026",
-      "allotmentDate": "TBA",
-      "listingDate": "TBA",
-      "minPrice": 2026,
-      "maxPrice": 11,
-      "lotSize": 1363,
-      "issueSizeCr": 100.0,
-      "gmp": 0,
-      "gmpTrend": "neutral",
-      "estListingPrice": 11,
-      "estGainPercent": 0.0,
-      "listingPrice": 11.0,
-      "currentPrice": 11.11,
-      "leadManager": "SEBI Registered Merchant Banker",
-      "registrar": "Bigshare Services",
-      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
-      "subscription": {
-        "qib": 0.0,
-        "nii": 0.0,
-        "retail": 0.0,
-        "total": 0.0
-      },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
-    },
-    {
-      "id": "live-25-sobo-films",
+      "id": "live-21-sobo-films",
       "companyName": "Sobo Films",
       "symbol": "SF",
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 2 days",
+      "statusNote": "Opens tomorrow",
       "openDate": "09 Dec 2026",
       "closeDate": "11 Dec 2026",
       "allotmentDate": "TBA",
@@ -825,7 +693,40 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
+    },
+    {
+      "id": "live-22-aditya-creative-ornaments",
+      "companyName": "Aditya Creative Ornaments",
+      "symbol": "ACO",
+      "category": "Mainboard",
+      "subCategory": "Mainboard",
+      "status": "Upcoming",
+      "statusNote": "Opens tomorrow",
+      "openDate": "09 Dec 2026",
+      "closeDate": "11 Dec 2026",
+      "allotmentDate": "TBA",
+      "listingDate": "TBA",
+      "minPrice": 2026,
+      "maxPrice": 11,
+      "lotSize": 1363,
+      "issueSizeCr": 100.0,
+      "gmp": 0,
+      "gmpTrend": "neutral",
+      "estListingPrice": 11,
+      "estGainPercent": 0.0,
+      "listingPrice": 11.0,
+      "currentPrice": 11.11,
+      "leadManager": "SEBI Registered Merchant Banker",
+      "registrar": "Bigshare Services",
+      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
+      "subscription": {
+        "qib": 0.0,
+        "nii": 0.0,
+        "retail": 0.0,
+        "total": 0.0
+      },
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "mahanadi-coalfields-mainboard",
@@ -858,7 +759,7 @@
         "retail": 0.35,
         "total": 0.49
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "crystal-crop-protection-mainboard",
@@ -891,7 +792,7 @@
         "retail": 9.71,
         "total": 17.68
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "watrana-rentals-sme",
@@ -924,7 +825,7 @@
         "retail": 4.8,
         "total": 3.2
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "shree-siddhivinayak-greentech-sme",
@@ -957,7 +858,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "foodlink-fb-holdings-mainboard",
@@ -990,7 +891,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-1-bombay-coated-special-steels-ltd",
@@ -1023,7 +924,7 @@
         "retail": 15.72,
         "total": 18.5
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-2-vedant-poly-fabs-sme",
@@ -1056,7 +957,7 @@
         "retail": 10.2,
         "total": 12.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-3-eaaa-india-alternatives-ltd",
@@ -1089,7 +990,7 @@
         "retail": 29.32,
         "total": 34.5
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-4-jio-platforms-ltd",
@@ -1122,7 +1023,7 @@
         "retail": 54.57,
         "total": 64.2
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-5-paras-healthcare-ltd",
@@ -1155,7 +1056,7 @@
         "retail": 25.33,
         "total": 29.8
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-6-hero-fincorp-ltd",
@@ -1188,7 +1089,7 @@
         "retail": 35.02,
         "total": 41.2
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-7-nsdl-national-securities-depository",
@@ -1221,7 +1122,7 @@
         "retail": 78.54,
         "total": 92.4
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-8-hdb-financial-services-ltd",
@@ -1254,7 +1155,7 @@
         "retail": 45.13,
         "total": 53.1
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-9-lg-electronics-india-ltd",
@@ -1287,7 +1188,7 @@
         "retail": 65.02,
         "total": 76.5
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-10-tata-capital-financial-services",
@@ -1320,7 +1221,7 @@
         "retail": 74.8,
         "total": 88.0
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-11-ather-energy-ltd",
@@ -1353,7 +1254,7 @@
         "retail": 22.44,
         "total": 26.4
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-12-zepto-kiranakart-technologies",
@@ -1386,7 +1287,7 @@
         "retail": 52.1,
         "total": 61.3
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-13-waaree-energies-ltd",
@@ -1419,7 +1320,7 @@
         "retail": 64.85,
         "total": 76.3
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-14-hyundai-motor-india-ltd",
@@ -1452,7 +1353,7 @@
         "retail": 1.95,
         "total": 2.3
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-15-bajaj-housing-finance-ltd",
@@ -1485,7 +1386,7 @@
         "retail": 54.06,
         "total": 63.6
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-16-kabra-jewels-sme",
@@ -1518,7 +1419,7 @@
         "retail": 123.42,
         "total": 145.2
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     },
     {
       "id": "archive-17-rikhav-securities-sme",
@@ -1551,7 +1452,7 @@
         "retail": 246.84,
         "total": 290.4
       },
-      "updatedAt": "07 Dec 2026, 08:28 PM IST"
+      "updatedAt": "08 Dec 2026, 09:45 AM IST"
     }
   ]
 }
