@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "13 Dec 2026, 12:58 AM IST",
+  "lastUpdated": "14 Dec 2026, 12:27 AM IST",
   "totalCount": 59,
   "ipos": [
     {
@@ -9,7 +9,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Open",
-      "statusNote": "Closes in 2 days",
+      "statusNote": "Closes tomorrow",
       "openDate": "11 Dec 2026",
       "closeDate": "15 Dec 2026",
       "allotmentDate": "TBA",
@@ -33,7 +33,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-2-govindah-nutrition",
@@ -42,7 +42,7 @@
       "category": "SME",
       "subCategory": "NSE SME",
       "status": "Open",
-      "statusNote": "Closes in 2 days",
+      "statusNote": "Closes tomorrow",
       "openDate": "11 Dec 2026",
       "closeDate": "15 Dec 2026",
       "allotmentDate": "TBA",
@@ -66,7 +66,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-3-social-worth-technologies",
@@ -75,7 +75,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Open",
-      "statusNote": "Closes tomorrow",
+      "statusNote": "Closes today (5 PM)",
       "openDate": "10 Dec 2026",
       "closeDate": "14 Dec 2026",
       "allotmentDate": "TBA",
@@ -99,7 +99,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-4-lalbaba-engineering",
@@ -108,7 +108,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Open",
-      "statusNote": "Closes tomorrow",
+      "statusNote": "Closes today (5 PM)",
       "openDate": "10 Dec 2026",
       "closeDate": "14 Dec 2026",
       "allotmentDate": "TBA",
@@ -132,7 +132,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-5-incred-holdings",
@@ -141,7 +141,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Closed",
-      "statusNote": "Allotment Out",
+      "statusNote": "Listed",
       "openDate": "09 Dec 2026",
       "closeDate": "11 Dec 2026",
       "allotmentDate": "TBA",
@@ -165,7 +165,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-6-aditya-creative-ornaments",
@@ -174,7 +174,7 @@
       "category": "SME",
       "subCategory": "NSE SME",
       "status": "Closed",
-      "statusNote": "Allotment Out",
+      "statusNote": "Listed",
       "openDate": "09 Dec 2026",
       "closeDate": "11 Dec 2026",
       "allotmentDate": "TBA",
@@ -198,7 +198,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-7-veritas-finance",
@@ -207,7 +207,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Closed",
-      "statusNote": "Allotment Out",
+      "statusNote": "Listed",
       "openDate": "09 Dec 2026",
       "closeDate": "11 Dec 2026",
       "allotmentDate": "TBA",
@@ -231,7 +231,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-8-sobo-films",
@@ -240,7 +240,7 @@
       "category": "SME",
       "subCategory": "NSE SME",
       "status": "Closed",
-      "statusNote": "Allotment Out",
+      "statusNote": "Listed",
       "openDate": "09 Dec 2026",
       "closeDate": "11 Dec 2026",
       "allotmentDate": "TBA",
@@ -264,7 +264,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-9-mehta-hitech",
@@ -297,7 +297,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-10-mother-agri-food",
@@ -330,7 +330,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-11-milestone-gears",
@@ -363,7 +363,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-12-shreyas-fabtech",
@@ -396,7 +396,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-13-gujarat-victory-forgings",
@@ -429,7 +429,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-14-cloud-interiors",
@@ -462,7 +462,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-15-yogiraj-powertech",
@@ -495,7 +495,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-16-integris-medtech",
@@ -528,7 +528,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-17-travelstack-tech",
@@ -561,7 +561,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-18-tmc-transformers",
@@ -594,7 +594,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-19-shree-balajee-tapes-packaging",
@@ -627,7 +627,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-20-vishwas-refoils-consumer",
@@ -660,7 +660,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-21-encube-ethicals",
@@ -693,7 +693,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-22-monomark-engineering",
@@ -726,7 +726,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-23-swara-baby-products",
@@ -759,7 +759,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-24-a-j-packaging",
@@ -792,7 +792,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-25-matangi-rubber",
@@ -825,7 +825,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-26-sillverton-industries",
@@ -834,7 +834,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 3 days",
+      "statusNote": "Opens in 2 days",
       "openDate": "16 Dec 2026",
       "closeDate": "18 Dec 2026",
       "allotmentDate": "TBA",
@@ -858,7 +858,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-27-svatantra-microfin",
@@ -867,7 +867,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 3 days",
+      "statusNote": "Opens in 2 days",
       "openDate": "16 Dec 2026",
       "closeDate": "18 Dec 2026",
       "allotmentDate": "TBA",
@@ -891,7 +891,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-28-ujin-pharma",
@@ -900,7 +900,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 4 days",
+      "statusNote": "Opens in 3 days",
       "openDate": "17 Dec 2026",
       "closeDate": "21 Dec 2026",
       "allotmentDate": "TBA",
@@ -924,7 +924,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-29-carlsberg-india",
@@ -933,7 +933,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 4 days",
+      "statusNote": "Opens in 3 days",
       "openDate": "17 Dec 2026",
       "closeDate": "21 Dec 2026",
       "allotmentDate": "TBA",
@@ -957,7 +957,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-30-hotel-polo-towers",
@@ -966,7 +966,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 4 days",
+      "statusNote": "Opens in 3 days",
       "openDate": "17 Dec 2026",
       "closeDate": "21 Dec 2026",
       "allotmentDate": "TBA",
@@ -990,7 +990,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-31-appl-containers",
@@ -999,7 +999,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 4 days",
+      "statusNote": "Opens in 3 days",
       "openDate": "17 Dec 2026",
       "closeDate": "21 Dec 2026",
       "allotmentDate": "TBA",
@@ -1023,7 +1023,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-32-anjali-labtech",
@@ -1032,7 +1032,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 5 days",
+      "statusNote": "Opens in 4 days",
       "openDate": "18 Dec 2026",
       "closeDate": "22 Dec 2026",
       "allotmentDate": "TBA",
@@ -1056,7 +1056,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-33-ndr-invit-trust",
@@ -1065,7 +1065,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 5 days",
+      "statusNote": "Opens in 4 days",
       "openDate": "18 Dec 2026",
       "closeDate": "22 Dec 2026",
       "allotmentDate": "TBA",
@@ -1089,7 +1089,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-34-meta-tech-ventures",
@@ -1098,7 +1098,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 2 days",
+      "statusNote": "Opens tomorrow",
       "openDate": "15 Dec 2026",
       "closeDate": "17 Dec 2026",
       "allotmentDate": "TBA",
@@ -1122,7 +1122,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-35-alps-digital-devices",
@@ -1131,7 +1131,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 2 days",
+      "statusNote": "Opens tomorrow",
       "openDate": "15 Dec 2026",
       "closeDate": "17 Dec 2026",
       "allotmentDate": "TBA",
@@ -1155,7 +1155,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-36-dasra-healthcare",
@@ -1164,7 +1164,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 2 days",
+      "statusNote": "Opens tomorrow",
       "openDate": "15 Dec 2026",
       "closeDate": "17 Dec 2026",
       "allotmentDate": "TBA",
@@ -1188,7 +1188,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "live-37-paptech-corp",
@@ -1197,7 +1197,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Upcoming",
-      "statusNote": "Opens in 2 days",
+      "statusNote": "Opens tomorrow",
       "openDate": "15 Dec 2026",
       "closeDate": "17 Dec 2026",
       "allotmentDate": "TBA",
@@ -1221,7 +1221,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "mahanadi-coalfields-mainboard",
@@ -1254,7 +1254,7 @@
         "retail": 0.35,
         "total": 0.49
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "crystal-crop-protection-mainboard",
@@ -1287,7 +1287,7 @@
         "retail": 9.71,
         "total": 17.68
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "watrana-rentals-sme",
@@ -1320,7 +1320,7 @@
         "retail": 4.8,
         "total": 3.2
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "shree-siddhivinayak-greentech-sme",
@@ -1353,7 +1353,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "foodlink-fb-holdings-mainboard",
@@ -1386,7 +1386,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-1-bombay-coated-special-steels-ltd",
@@ -1419,7 +1419,7 @@
         "retail": 15.72,
         "total": 18.5
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-2-vedant-poly-fabs-sme",
@@ -1452,7 +1452,7 @@
         "retail": 10.2,
         "total": 12.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-3-eaaa-india-alternatives-ltd",
@@ -1485,7 +1485,7 @@
         "retail": 29.32,
         "total": 34.5
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-4-jio-platforms-ltd",
@@ -1518,7 +1518,7 @@
         "retail": 54.57,
         "total": 64.2
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-5-paras-healthcare-ltd",
@@ -1551,7 +1551,7 @@
         "retail": 25.33,
         "total": 29.8
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-6-hero-fincorp-ltd",
@@ -1584,7 +1584,7 @@
         "retail": 35.02,
         "total": 41.2
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-7-nsdl-national-securities-depository",
@@ -1617,7 +1617,7 @@
         "retail": 78.54,
         "total": 92.4
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-8-hdb-financial-services-ltd",
@@ -1650,7 +1650,7 @@
         "retail": 45.13,
         "total": 53.1
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-9-lg-electronics-india-ltd",
@@ -1683,7 +1683,7 @@
         "retail": 65.02,
         "total": 76.5
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-10-tata-capital-financial-services",
@@ -1716,7 +1716,7 @@
         "retail": 74.8,
         "total": 88.0
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-11-ather-energy-ltd",
@@ -1749,7 +1749,7 @@
         "retail": 22.44,
         "total": 26.4
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-12-zepto-kiranakart-technologies",
@@ -1782,7 +1782,7 @@
         "retail": 52.1,
         "total": 61.3
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-13-waaree-energies-ltd",
@@ -1815,7 +1815,7 @@
         "retail": 64.85,
         "total": 76.3
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-14-hyundai-motor-india-ltd",
@@ -1848,7 +1848,7 @@
         "retail": 1.95,
         "total": 2.3
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-15-bajaj-housing-finance-ltd",
@@ -1881,7 +1881,7 @@
         "retail": 54.06,
         "total": 63.6
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-16-kabra-jewels-sme",
@@ -1914,7 +1914,7 @@
         "retail": 123.42,
         "total": 145.2
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     },
     {
       "id": "archive-17-rikhav-securities-sme",
@@ -1947,7 +1947,7 @@
         "retail": 246.84,
         "total": 290.4
       },
-      "updatedAt": "13 Dec 2026, 12:58 AM IST"
+      "updatedAt": "14 Dec 2026, 12:27 AM IST"
     }
   ]
 }
