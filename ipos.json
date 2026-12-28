@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "28 Dec 2026, 06:26 PM IST",
-  "totalCount": 44,
+  "lastUpdated": "29 Dec 2026, 04:47 AM IST",
+  "totalCount": 42,
   "ipos": [
     {
       "id": "live-1-transline-technologies",
@@ -9,7 +9,7 @@
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Open",
-      "statusNote": "Closes in 2 days",
+      "statusNote": "Closes tomorrow",
       "openDate": "28 Dec 2026",
       "closeDate": "30 Dec 2026",
       "allotmentDate": "TBA",
@@ -33,82 +33,16 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
-      "id": "live-2-conceptia-technologies",
-      "companyName": "Conceptia Technologies",
-      "symbol": "CT",
-      "category": "SME",
-      "subCategory": "NSE SME",
-      "status": "Open",
-      "statusNote": "Closes in 2 days",
-      "openDate": "28 Dec 2026",
-      "closeDate": "30 Dec 2026",
-      "allotmentDate": "TBA",
-      "listingDate": "TBA",
-      "minPrice": 76,
-      "maxPrice": 81,
-      "lotSize": 1481,
-      "issueSizeCr": 100.0,
-      "gmp": 81,
-      "gmpTrend": "up",
-      "estListingPrice": 162,
-      "estGainPercent": 100.0,
-      "listingPrice": 162.0,
-      "currentPrice": 163.62,
-      "leadManager": "SEBI Registered Merchant Banker",
-      "registrar": "Link Intime India",
-      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-      "subscription": {
-        "qib": 0.0,
-        "nii": 0.0,
-        "retail": 0.0,
-        "total": 0.0
-      },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
-    },
-    {
-      "id": "live-3-shriram-food-industry",
-      "companyName": "Shriram Food Industry",
-      "symbol": "SFI",
-      "category": "Mainboard",
-      "subCategory": "Mainboard",
-      "status": "Open",
-      "statusNote": "Closes in 2 days",
-      "openDate": "28 Dec 2026",
-      "closeDate": "30 Dec 2026",
-      "allotmentDate": "TBA",
-      "listingDate": "TBA",
-      "minPrice": 52,
-      "maxPrice": 57,
-      "lotSize": 263,
-      "issueSizeCr": 100.0,
-      "gmp": 57,
-      "gmpTrend": "up",
-      "estListingPrice": 114,
-      "estGainPercent": 100.0,
-      "listingPrice": 114.0,
-      "currentPrice": 115.14,
-      "leadManager": "SEBI Registered Merchant Banker",
-      "registrar": "Bigshare Services",
-      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
-      "subscription": {
-        "qib": 0.0,
-        "nii": 0.0,
-        "retail": 0.0,
-        "total": 0.0
-      },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
-    },
-    {
-      "id": "live-4-oswal-cables",
+      "id": "live-2-oswal-cables",
       "companyName": "Oswal Cables",
       "symbol": "OC",
       "category": "Mainboard",
       "subCategory": "Mainboard",
       "status": "Open",
-      "statusNote": "Closes in 2 days",
+      "statusNote": "Closes tomorrow",
       "openDate": "28 Dec 2026",
       "closeDate": "30 Dec 2026",
       "allotmentDate": "TBA",
@@ -132,7 +66,73 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
+    },
+    {
+      "id": "live-3-conceptia-technologies",
+      "companyName": "Conceptia Technologies",
+      "symbol": "CT",
+      "category": "SME",
+      "subCategory": "NSE SME",
+      "status": "Open",
+      "statusNote": "Closes tomorrow",
+      "openDate": "28 Dec 2026",
+      "closeDate": "30 Dec 2026",
+      "allotmentDate": "TBA",
+      "listingDate": "TBA",
+      "minPrice": 76,
+      "maxPrice": 81,
+      "lotSize": 1481,
+      "issueSizeCr": 100.0,
+      "gmp": 81,
+      "gmpTrend": "up",
+      "estListingPrice": 162,
+      "estGainPercent": 100.0,
+      "listingPrice": 162.0,
+      "currentPrice": 163.62,
+      "leadManager": "SEBI Registered Merchant Banker",
+      "registrar": "Link Intime India",
+      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
+      "subscription": {
+        "qib": 0.0,
+        "nii": 0.0,
+        "retail": 0.0,
+        "total": 0.0
+      },
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
+    },
+    {
+      "id": "live-4-shriram-food-industry",
+      "companyName": "Shriram Food Industry",
+      "symbol": "SFI",
+      "category": "Mainboard",
+      "subCategory": "Mainboard",
+      "status": "Open",
+      "statusNote": "Closes tomorrow",
+      "openDate": "28 Dec 2026",
+      "closeDate": "30 Dec 2026",
+      "allotmentDate": "TBA",
+      "listingDate": "TBA",
+      "minPrice": 52,
+      "maxPrice": 57,
+      "lotSize": 263,
+      "issueSizeCr": 100.0,
+      "gmp": 57,
+      "gmpTrend": "up",
+      "estListingPrice": 114,
+      "estGainPercent": 100.0,
+      "listingPrice": 114.0,
+      "currentPrice": 115.14,
+      "leadManager": "SEBI Registered Merchant Banker",
+      "registrar": "Bigshare Services",
+      "registrarUrl": "https://ipo.bigshareonline.com/IPO_Status.html",
+      "subscription": {
+        "qib": 0.0,
+        "nii": 0.0,
+        "retail": 0.0,
+        "total": 0.0
+      },
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "live-5-maharaja-polyfab",
@@ -165,7 +165,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "live-6-sagar-defence-engineering",
@@ -198,7 +198,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "live-7-supreet-chemicals",
@@ -231,7 +231,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "live-8-krishna-buildspace",
@@ -264,76 +264,10 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
-      "id": "live-9-ecofuel-systems",
-      "companyName": "Ecofuel Systems",
-      "symbol": "ES",
-      "category": "SME",
-      "subCategory": "NSE SME",
-      "status": "Closed",
-      "statusNote": "Listed",
-      "openDate": "21 Dec 2026",
-      "closeDate": "23 Dec 2026",
-      "allotmentDate": "TBA",
-      "listingDate": "TBA",
-      "minPrice": 103,
-      "maxPrice": 108,
-      "lotSize": 1111,
-      "issueSizeCr": 100.0,
-      "gmp": 108,
-      "gmpTrend": "up",
-      "estListingPrice": 216,
-      "estGainPercent": 100.0,
-      "listingPrice": 216.0,
-      "currentPrice": 218.16,
-      "leadManager": "SEBI Registered Merchant Banker",
-      "registrar": "Maashitla Securities",
-      "registrarUrl": "https://maashitla.com/allotment-status/public-issues",
-      "subscription": {
-        "qib": 0.0,
-        "nii": 0.0,
-        "retail": 0.0,
-        "total": 0.0
-      },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
-    },
-    {
-      "id": "live-10-neptune-holidays",
-      "companyName": "Neptune Holidays",
-      "symbol": "NH",
-      "category": "SME",
-      "subCategory": "NSE SME",
-      "status": "Closed",
-      "statusNote": "Listed",
-      "openDate": "21 Dec 2026",
-      "closeDate": "23 Dec 2026",
-      "allotmentDate": "TBA",
-      "listingDate": "TBA",
-      "minPrice": 67,
-      "maxPrice": 72,
-      "lotSize": 1666,
-      "issueSizeCr": 100.0,
-      "gmp": 72,
-      "gmpTrend": "up",
-      "estListingPrice": 144,
-      "estGainPercent": 100.0,
-      "listingPrice": 144.0,
-      "currentPrice": 145.44,
-      "leadManager": "SEBI Registered Merchant Banker",
-      "registrar": "Link Intime India",
-      "registrarUrl": "https://in.mpms.mufg.com/Initial_Offer/public-issues.html",
-      "subscription": {
-        "qib": 0.0,
-        "nii": 0.0,
-        "retail": 0.0,
-        "total": 0.0
-      },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
-    },
-    {
-      "id": "live-11-ndr-invit-trust",
+      "id": "live-9-ndr-invit-trust",
       "companyName": "NDR InvIT Trust",
       "symbol": "NIT",
       "category": "Mainboard",
@@ -363,10 +297,10 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
-      "id": "live-12-utazzo-services",
+      "id": "live-10-utazzo-services",
       "companyName": "Utazzo Services",
       "symbol": "US",
       "category": "SME",
@@ -396,10 +330,10 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
-      "id": "live-13-anjali-labtech",
+      "id": "live-11-anjali-labtech",
       "companyName": "Anjali Labtech",
       "symbol": "AL",
       "category": "Mainboard",
@@ -429,10 +363,10 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
-      "id": "live-14-apar-advertisers",
+      "id": "live-12-apar-advertisers",
       "companyName": "Apar Advertisers",
       "symbol": "AA",
       "category": "Mainboard",
@@ -462,10 +396,10 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
-      "id": "live-15-ujin-pharma",
+      "id": "live-13-ujin-pharma",
       "companyName": "Ujin Pharma",
       "symbol": "UP",
       "category": "Mainboard",
@@ -495,10 +429,10 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
-      "id": "live-16-carlsberg-india",
+      "id": "live-14-carlsberg-india",
       "companyName": "Carlsberg India",
       "symbol": "CI",
       "category": "Mainboard",
@@ -528,10 +462,10 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
-      "id": "live-17-hotel-polo-towers",
+      "id": "live-15-hotel-polo-towers",
       "companyName": "Hotel Polo Towers",
       "symbol": "HPT",
       "category": "Mainboard",
@@ -561,10 +495,10 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
-      "id": "live-18-appl-containers",
+      "id": "live-16-appl-containers",
       "companyName": "Appl Containers",
       "symbol": "AC",
       "category": "Mainboard",
@@ -594,10 +528,10 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
-      "id": "live-19-harit-industries",
+      "id": "live-17-harit-industries",
       "companyName": "Harit Industries",
       "symbol": "HI",
       "category": "Mainboard",
@@ -627,10 +561,10 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
-      "id": "live-20-sillverton-industries",
+      "id": "live-18-sillverton-industries",
       "companyName": "Sillverton Industries",
       "symbol": "SI",
       "category": "Mainboard",
@@ -660,10 +594,10 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
-      "id": "live-21-svatantra-microfin",
+      "id": "live-19-svatantra-microfin",
       "companyName": "Svatantra Microfin",
       "symbol": "SM",
       "category": "Mainboard",
@@ -693,10 +627,10 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
-      "id": "live-22-paptech-corp",
+      "id": "live-20-paptech-corp",
       "companyName": "Paptech Corp",
       "symbol": "PC",
       "category": "Mainboard",
@@ -726,7 +660,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "mahanadi-coalfields-mainboard",
@@ -759,7 +693,7 @@
         "retail": 0.35,
         "total": 0.49
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "crystal-crop-protection-mainboard",
@@ -792,7 +726,7 @@
         "retail": 9.71,
         "total": 17.68
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "watrana-rentals-sme",
@@ -825,7 +759,7 @@
         "retail": 4.8,
         "total": 3.2
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "shree-siddhivinayak-greentech-sme",
@@ -858,7 +792,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "foodlink-fb-holdings-mainboard",
@@ -891,7 +825,7 @@
         "retail": 0.0,
         "total": 0.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-1-bombay-coated-special-steels-ltd",
@@ -924,7 +858,7 @@
         "retail": 15.72,
         "total": 18.5
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-2-vedant-poly-fabs-sme",
@@ -957,7 +891,7 @@
         "retail": 10.2,
         "total": 12.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-3-eaaa-india-alternatives-ltd",
@@ -990,7 +924,7 @@
         "retail": 29.32,
         "total": 34.5
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-4-jio-platforms-ltd",
@@ -1023,7 +957,7 @@
         "retail": 54.57,
         "total": 64.2
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-5-paras-healthcare-ltd",
@@ -1056,7 +990,7 @@
         "retail": 25.33,
         "total": 29.8
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-6-hero-fincorp-ltd",
@@ -1089,7 +1023,7 @@
         "retail": 35.02,
         "total": 41.2
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-7-nsdl-national-securities-depository",
@@ -1122,7 +1056,7 @@
         "retail": 78.54,
         "total": 92.4
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-8-hdb-financial-services-ltd",
@@ -1155,7 +1089,7 @@
         "retail": 45.13,
         "total": 53.1
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-9-lg-electronics-india-ltd",
@@ -1188,7 +1122,7 @@
         "retail": 65.02,
         "total": 76.5
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-10-tata-capital-financial-services",
@@ -1221,7 +1155,7 @@
         "retail": 74.8,
         "total": 88.0
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-11-ather-energy-ltd",
@@ -1254,7 +1188,7 @@
         "retail": 22.44,
         "total": 26.4
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-12-zepto-kiranakart-technologies",
@@ -1287,7 +1221,7 @@
         "retail": 52.1,
         "total": 61.3
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-13-waaree-energies-ltd",
@@ -1320,7 +1254,7 @@
         "retail": 64.85,
         "total": 76.3
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-14-hyundai-motor-india-ltd",
@@ -1353,7 +1287,7 @@
         "retail": 1.95,
         "total": 2.3
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-15-bajaj-housing-finance-ltd",
@@ -1386,7 +1320,7 @@
         "retail": 54.06,
         "total": 63.6
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-16-kabra-jewels-sme",
@@ -1419,7 +1353,7 @@
         "retail": 123.42,
         "total": 145.2
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     },
     {
       "id": "archive-17-rikhav-securities-sme",
@@ -1452,7 +1386,7 @@
         "retail": 246.84,
         "total": 290.4
       },
-      "updatedAt": "28 Dec 2026, 06:26 PM IST"
+      "updatedAt": "29 Dec 2026, 04:47 AM IST"
     }
   ]
 }
